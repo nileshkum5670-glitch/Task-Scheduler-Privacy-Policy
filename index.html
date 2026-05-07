@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Task Scheduler</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 16px;
+            line-height: 1.5;
+            color: #1a1a1a;
+        }
+
+        .paper {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            padding: 24px 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        /* Language Buttons - Simple */
+        .lang-bar {
+            display: flex;
+            gap: 12px;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 12px;
+        }
+
+        .lang-btn {
+            background: none;
+            border: none;
+            font-size: 14px;
+            padding: 6px 14px;
+            cursor: pointer;
+            color: #555;
+            font-weight: normal;
+            border-radius: 20px;
+        }
+
+        .lang-btn.active {
+            background: #e0e0e0;
+            color: #000;
+            font-weight: 500;
+        }
+
+        /* Simple Header */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid #eaeaea;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #111;
+        }
+
+        .header p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .last-updated {
+            background: #f9f9f9;
+            padding: 8px 12px;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        /* Content Sections - Very Simple */
+        .section {
+            margin-bottom: 24px;
+        }
+
+        .section h2 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #111;
+            border-left: 3px solid #aaa;
+            padding-left: 12px;
+        }
+
+        .section p {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .section ul {
+            margin-left: 24px;
+            margin-top: 6px;
+            margin-bottom: 8px;
+        }
+
+        .section li {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 6px;
+        }
+
+        .badge {
+            background: #ececec;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Simple Contact Box */
+        .contact {
+            background: #fafafa;
+            padding: 16px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+
+        .contact p {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        .contact a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 11px;
+            color: #888;
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid #eee;
+        }
+
+        hr {
+            margin: 16px 0;
+            border: none;
+            border-top: 1px solid #eee;
+        }
+
+        /* Simple helper */
+        .text-small {
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+<div class="paper">
+
+    <!-- Simple Language Switcher -->
+    <div class="lang-bar">
+        <button class="lang-btn active" id="btnHindi">🇮🇳 हिंदी</button>
+        <button class="lang-btn" id="btnEnglish">🇬🇧 English</button>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>🔒 Task Scheduler</h1>
+        <p>Privacy Policy</p>
+    </div>
+
+    <div class="last-updated">
+        📅 Last Updated: <span id="updateDate">May 7, 2026</span>
+    </div>
+
+    <!-- HINDI CONTENT -->
+    <div id="hindiContent">
+        <div class="section">
+            <h2>1. परिचय</h2>
+            <p>Task Scheduler आपकी निजता का पूरा सम्मान करता है। यह ऐप <strong>कोई भी व्यक्तिगत डेटा एकत्र, संग्रहित या साझा नहीं करता</strong>। सारा डेटा सिर्फ आपके फोन में रहता है।</p>
+        </div>
+
+        <div class="section">
+            <h2>2. हम क्या डेटा लेते हैं?</h2>
+            <p><strong>✅ बिल्कुल कुछ नहीं।</strong> हम ये नहीं लेते:</p>
+            <ul>
+                <li>नाम, ईमेल, फोन नंबर</li>
+                <li>आपके लिखे टेक्स्ट (रिमाइंडर)</li>
+                <li>कोई लॉगिन या ट्रैकिंग</li>
+                <li>कोई विज्ञापन या थर्ड-पार्टी टूल</li>
+            </ul>
+            <p>आपके टास्क, टाइम, डेट, रिपीट ऑप्शन सिर्फ आपके फोन की <span class="badge">लोकल स्टोरेज</span> में सेव होते हैं।</p>
+        </div>
+
+        <div class="section">
+            <h2>3. परमिशन (अनुमतियाँ)</h2>
+            <p>ऐप को बस इन चीज़ों की ज़रूरत है:</p>
+            <ul>
+                <li><strong>नोटिफिकेशन</strong> – समय पर याद दिलाने के लिए</li>
+                <li><strong>अलार्म</strong> – सही समय पर रिंगटोन और वाइब्रेशन चालू करने के लिए</li>
+                <li><strong>वाइब्रेशन</strong> – अगर आप विकल्प ऑन करें तो कंपन हो</li>
+            </ul>
+            <p>कोई भी डेटा इंटरनेट पर नहीं जाता। सब कुछ आपके फोन के अंदर ही होता है।</p>
+        </div>
+
+        <div class="section">
+            <h2>4. आवाज़ में पढ़ना (TTS)</h2>
+            <p>जब आप हिंदी या अंग्रेजी वॉइस ऑन करते हैं, तो ऐप आपके फोन के अंदर के TTS इंजन का उपयोग करता है। आपका टेक्स्ट <strong>कभी बाहर नहीं भेजा जाता</strong>।</p>
+        </div>
+
+        <div class="section">
+            <h2>5. बच्चों की गोपनीयता</h2>
+            <p>हम 13 साल से कम उम्र के बच्चों से कोई जानकारी नहीं लेते। क्योंकि हम कुछ लेते ही नहीं, इसलिए बच्चे सुरक्षित रूप से ऐप चला सकते हैं।</p>
+        </div>
+
+        <div class="section">
+            <h2>6. डेटा स्टोर और डिलीट</h2>
+            <p>सारे टास्क आपके फोन पर रहते हैं। ऐप अनइंस्टॉल करने पर सब अपने आप हट जाता है। आप चाहें तो अंदर से मैन्युअली भी डिलीट कर सकते हैं।</p>
+        </div>
+
+        <div class="contact">
+            <p>📧 <strong>कोई प्रश्न? संपर्क करें:</strong></p>
+            <p><a href="mailto:privacy@taskscheduler.app">privacy@taskscheduler.app</a></p>
+            <p class="text-small">(कृपया इस ईमेल को अपनी असली ईमेल आईडी से बदलें)</p>
+        </div>
+    </div>
+
+    <!-- ENGLISH CONTENT (hidden by default) -->
+    <div id="englishContent" style="display: none;">
+        <div class="section">
+            <h2>1. Introduction</h2>
+            <p>Task Scheduler respects your privacy. This app <strong>does not collect, store, or share any personal data</strong>. All data stays only on your phone.</p>
+        </div>
+
+        <div class="section">
+            <h2>2. What data do we collect?</h2>
+            <p><strong>✅ Nothing at all.</strong> We do NOT collect:</p>
+            <ul>
+                <li>Name, email, phone number</li>
+                <li>Your reminder text</li>
+                <li>Any login or tracking info</li>
+                <li>Ads or third-party tools</li>
+            </ul>
+            <p>Your tasks, time, date, repeat options are saved only in your phone's <span class="badge">local storage</span>.</p>
+        </div>
+
+        <div class="section">
+            <h2>3. Permissions</h2>
+            <p>We need only these permissions:</p>
+            <ul>
+                <li><strong>Notification</strong> – to remind you on time</li>
+                <li><strong>Alarm</strong> – to play ringtone & vibration at exact time</li>
+                <li><strong>Vibration</strong> – if you turn on vibration option</li>
+            </ul>
+            <p>No data is sent over the internet. Everything stays inside your phone.</p>
+        </div>
+
+        <div class="section">
+            <h2>4. Text-to-Speech (Voice Output)</h2>
+            <p>When you enable Hindi or English voice, the app uses your phone's built-in TTS engine. Your text is <strong>never sent outside</strong> your device.</p>
+        </div>
+
+        <div class="section">
+            <h2>5. Children's Privacy</h2>
+            <p>We do not collect any information from children under 13. Since we collect nothing, children can use this app safely.</p>
+        </div>
+
+        <div class="section">
+            <h2>6. Data Storage & Deletion</h2>
+            <p>All tasks remain on your phone. Uninstalling the app automatically deletes all data. You can also manually delete tasks from inside the app.</p>
+        </div>
+
+        <div class="contact">
+            <p>📧 <strong>Any questions? Contact us:</strong></p>
+            <p><a href="mailto:privacy@taskscheduler.app">privacy@taskscheduler.app</a></p>
+            <p class="text-small">(kumarn17717@gmail.com)</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 Task Scheduler – All rights reserved.
+    </div>
+</div>
+
+<script>
+    // Auto update date
+    const today = new Date();
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    document.getElementById('updateDate').innerText = today.toLocaleDateString(undefined, options);
+
+    // Simple language switch
+    const hindiDiv = document.getElementById('hindiContent');
+    const englishDiv = document.getElementById('englishContent');
+    const hindiBtn = document.getElementById('btnHindi');
+    const englishBtn = document.getElementById('btnEnglish');
+
+    function setLang(lang) {
+        if (lang === 'hi') {
+            hindiDiv.style.display = 'block';
+            englishDiv.style.display = 'none';
+            hindiBtn.classList.add('active');
+            englishBtn.classList.remove('active');
+        } else {
+            hindiDiv.style.display = 'none';
+            englishDiv.style.display = 'block';
+            englishBtn.classList.add('active');
+            hindiBtn.classList.remove('active');
+        }
+    }
+
+    hindiBtn.onclick = () => setLang('hi');
+    englishBtn.onclick = () => setLang('en');
+
+    // Default Hindi for Indian users - but check browser language
+    if (navigator.language && navigator.language.startsWith('en')) {
+        setLang('en');
+    } else {
+        setLang('hi');
+    }
+</script>
+</body>
+</html>
